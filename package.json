@@ -1,5 +1,5 @@
 {
-  "name": "@cyanheads/pubchem-mcp-server",
+  "name": "@iflow-mcp/cyanheads-pubchem-mcp-server",
   "version": "1.0.0",
   "description": "A Model Context Protocol (MCP) server providing comprehensive LLM tools for the PubChem PUG REST API.",
   "main": "dist/index.js",
@@ -7,7 +7,7 @@
     "dist"
   ],
   "bin": {
-    "pubchem-mcp-server": "dist/index.js"
+    "iflow-mcp-cyanheads-pubchem-mcp-server": "dist/index.js"
   },
   "exports": "./dist/index.js",
   "types": "dist/index.d.ts",
